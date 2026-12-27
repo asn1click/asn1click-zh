@@ -43,7 +43,7 @@
 - **REST API** — 从您的代码或测试中调用；提供 Python 客户端（`pip install asn1click`）。
 - **MCP** — 让 Claude 等 AI 助手直接读写 V2X 消息：`https://mcp.asn1click.com/mcp`
 
-网页工具目前为英文界面，内置的 Ask AI 可以直接用中文提问。解码和编码时，您的消息内容不会被保存。
+网页工具目前为英文界面，内置的 Ask AI 可以直接用中文提问。
 
 ## 问题与建议
 
